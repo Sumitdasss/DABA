@@ -1,0 +1,458 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    height:900px;
+    width: 900px;
+    background-color: orange;
+    margin:0 auto;
+    position: relative;
+}
+.myDiv{
+   height: 800px; 
+   width: 800px;
+   background-color: blanchedalmond;
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%,-50%);
+
+
+}
+.start{
+display: flex;
+}
+.one{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(7, 6, 6);
+     color:white;
+     font-size: 70px;
+    text-align: center;}
+     
+.two{
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    color: black;
+    font-size: 70px;
+    text-align: center;
+}
+.three{
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    color: white;
+    font-size: 70px;
+    text-align: center;
+}
+.four{
+    height: 100px;
+    width: 100px;
+    background-color:white;
+    color: black;
+    font-size: 70px;
+    text-align: center;
+    
+}
+.five{
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    color: white;
+    font-size: 70px;
+    text-align: center;
+    
+}
+.six{
+    height: 100px;
+    width: 100px;
+    background-color:white;
+    color: black;
+    font-size: 70px;
+    text-align: center;
+}
+.seven{
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    color: white;
+    font-size: 70px;
+    text-align: center;
+    
+}
+.eight{
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    color: black;
+    font-size: 70px;
+    text-align: center;
+    
+}
+.start2{
+    display: flex;
+}
+.one1{
+    height: 100px;
+    width: 100px;
+    background-color:white;color: black;
+    font-size: 70px;
+    text-align: center;
+}
+.one2{
+    height: 100px;
+    width: 100px;
+    background-color: black;color: white;
+    font-size: 70px;
+    text-align: center;
+}
+.one3{
+    height: 100px;
+    width: 100px;
+    background-color: white;color: black;
+    font-size: 70px;
+    text-align: center;
+}
+.one4{
+    height: 100px;
+    width: 100px;
+    background-color: black;color: white;
+    font-size: 70px;
+    text-align: center;
+}
+.one5{
+    height: 100px;
+    width: 100px;
+    background-color: white;color: black;
+    font-size: 70px;
+    text-align: center;
+   
+
+}
+ .one6{
+    height: 100px;
+    width: 100px;
+    background-color: black;color: white;
+    font-size: 70px;
+    text-align: center;
+}
+ .one7{
+    height: 100px;
+    width: 100px;
+    background-color: white;color: black;
+    font-size: 70px;
+    text-align: center;
+}
+ .one8{
+    height: 100px;
+    width: 100px;
+    background-color: black;color: white;
+    font-size: 70px;
+    text-align: center;
+}
+.start3{
+    display: flex;
+}
+.two1{ height: 100px;
+    width: 100px;
+    background-color: black;
+
+}
+.two2{ height: 100px;
+    width: 100px;
+    background-color: white;
+
+}
+.two3{ height: 100px;
+    width: 100px;
+    background-color: black;
+
+}
+.two4{ height: 100px;
+    width: 100px;
+    background-color: white;
+
+}
+.two5{ height: 100px;
+    width: 100px;
+    background-color: black;
+
+}
+.two6{ height: 100px;
+    width: 100px;
+    background-color: white;
+
+}
+.two7{ height: 100px;
+    width: 100px;
+    background-color: black;
+
+}
+.two8{ height: 100px;
+    width: 100px;
+    background-color: white;
+
+}
+.start4{
+    display: flex;
+}
+.three1{
+height: 100px;
+    width: 100px;
+    background-color: white;
+}
+.three2{
+     height: 100px;
+    width: 100px;
+    background-color: black;
+}
+.three3{height: 100px;
+    width: 100px;
+    background-color: white;
+
+}
+.three4{
+     height: 100px;
+    width: 100px;
+    background-color:black;
+}
+.three5{
+    height: 100px;
+    width: 100px;
+    background-color: white;
+}
+.three6{ height: 100px;
+    width: 100px;
+    background-color: black;
+
+}
+.three7{
+    height: 100px;
+    width: 100px;
+    background-color: white;
+}
+.three8{
+     height: 100px;
+    width: 100px;
+    background-color:black;
+
+}
+.start5{
+    display: flex;
+}
+.four1{
+    height: 100px;
+    width: 100px;
+    background-color:black;
+}
+.four2{
+    height: 100px;
+    width: 100px;
+    background-color:white;
+}
+.four3{
+    height: 100px;
+    width: 100px;
+    background-color:black;
+}
+.four4{
+    height: 100px;
+    width: 100px;
+    background-color:white;
+}
+.four5{
+    height: 100px;
+    width: 100px;
+    background-color:black;
+}
+.four6{
+    height: 100px;
+    width: 100px;
+    background-color:white;
+}
+.four7{
+    height: 100px;
+    width: 100px;
+    background-color:black;
+}
+.four8{
+    height: 100px;
+    width: 100px;
+    background-color:white;
+}
+.start6{
+    display: flex;
+}
+.five1{
+     height: 100px;
+    width: 100px;
+    background-color:white;
+}
+ .five2 {
+     height: 100px;
+    width: 100px;
+    background-color: black;
+ }   
+ .five3{
+     height: 100px;
+    width: 100px;
+    background-color:white;
+}
+.five4{
+     height: 100px;
+    width: 100px;
+    background-color: black;
+}
+.five5{
+     height: 100px;
+    width: 100px;
+    background-color:white;
+}
+
+.five6{
+     height: 100px;
+    width: 100px;
+    background-color:black;}
+    .five7{
+           height: 100px;
+    width: 100px;
+    background-color:white;
+    }
+    .five8{
+          height: 100px;
+    width: 100px;
+    background-color:black;
+    }
+    .start7{
+      display: flex;  
+    }
+    .six1{  height: 100px;
+    width: 100px;
+    background-color:black;
+    color: white;
+    font-size: 70px;
+    text-align: center;
+
+    }
+    .six2{  height: 100px;
+    width: 100px;
+    background-color:white;
+    color: black;
+    font-size: 70px;
+    text-align: center;
+
+    }
+    .six3{  height: 100px;
+    width: 100px;
+    background-color:black; color: white;
+    font-size: 70px;
+    text-align: center;
+
+
+    }
+    .six4{  height: 100px;
+    width: 100px;
+    background-color:white;color: black;
+    font-size: 70px;
+    text-align: center;
+
+    }
+    .six5{  height: 100px;
+    width: 100px;
+    background-color:black; color: white;
+    font-size: 70px;
+    text-align: center;
+
+    }
+    .six6{  height: 100px;
+    width: 100px;
+    background-color:white;color: black;
+    font-size: 70px;
+    text-align: center;
+
+    }
+    .six7{  height: 100px;
+    width: 100px;
+    background-color:black;color: white;
+    font-size: 70px;
+    text-align: center;
+
+    }
+    .six8{  height: 100px;
+    width: 100px;
+    background-color:white;color: black;
+    font-size: 70px;
+    text-align: center;
+
+
+    }
+    .start8{
+        display: flex;
+    }
+    .seven1{
+        height: 100px;
+    width: 100px;
+    background-color:white;
+    color: #000;
+    font-size: 70px;
+    text-align: center;
+    }
+    .seven2{
+        height: 100px;
+    width: 100px;
+    background-color:black;color: white;
+    font-size: 70px;
+    text-align: center;
+
+
+    }
+    .seven3{
+         height: 100px;
+    width: 100px;
+    background-color:white;color: #000;
+    font-size: 70px;
+    text-align: center;
+    }
+    .seven4{
+        height: 100px;
+    width: 100px;
+    background-color:black;color: white;
+    font-size: 70px;
+    text-align: center;
+    }
+    .seven5{
+          height: 100px;
+    width: 100px;
+    background-color:white;color: #000;
+    font-size: 70px;
+    text-align: center;
+    }
+    .seven6{
+        height: 100px;
+    width: 100px;
+    background-color:black;color: white;
+    font-size: 70px;
+    text-align: center;
+    }
+    .seven7{
+            height: 100px;
+    width: 100px;
+    background-color:white;color: #000;
+    font-size: 70px;
+    text-align: center;
+    }
+    .seven8{
+         height: 100px;
+    width: 100px;
+    background-color:black;color: white;
+    font-size: 70px;
+    text-align: center;
+    }
+
+
+
+
+
+
